@@ -61,3 +61,5 @@ namespace BIMFace.SDK.CSharp.Sample.WinForm.Properties {
         }
     }
 }
+
+// d0f0cf
